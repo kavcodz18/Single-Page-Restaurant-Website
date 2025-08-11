@@ -1,0 +1,53 @@
+
+
+*{ margin: 0;
+   padding:0;}
+    
+    
+    nav  {
+    background-color: olivedrab;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+h1,li,ul{
+   display:inline;
+}
+
+li {
+    color:black;
+    cursor: pointer;
+}
+
+li:hover {
+    color:white;
+}
+.box {
+    border:4px olivedrab solid;
+    width:250px;
+    height:280px;
+    display: inline-block;
+    text-align:center;
+    margin:30px 30px 20px 25px;
+    
+}
+.box:hover {
+    background-color: lightgreen;
+    color:black
+}
+
+.contact {
+     background-color: olivedrab;
+     display: block;
+     color: white;
+     text-align: center;
+
+}
+
+input {
+    width:100px;
+    height:20px;
+}
+
+
